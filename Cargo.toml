@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = [
+    "crate-with-it",
+    "crate-with-binary"
+]
+

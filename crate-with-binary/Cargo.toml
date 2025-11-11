@@ -1,0 +1,8 @@
+[package]
+name = "crate-with-binary"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+foundations = { version = "5.1.0", default-features = false, features = ["jemalloc"] }
+crate-with-it = { path = "../crate-with-it" }

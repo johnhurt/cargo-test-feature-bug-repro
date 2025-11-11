@@ -1,0 +1,11 @@
+[package]
+name = "crate-with-it"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name="crate_with_it"
+path = "src/lib.rs"
+
+[dependencies]
+foundations = { version = "5.1.1", default-features = false }
